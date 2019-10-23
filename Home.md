@@ -1,1 +1,1 @@
-Welcome to the PrimerEjercicioPush wiki!
+#Comandos
