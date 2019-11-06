@@ -86,7 +86,7 @@ pisa los cambios del directorio de trabajo
 # ExplicaciónEjercicio
 1. Primero he creado el repositiorio privado en githum y he creado el README.md y el .gitignore
 2. Después he descargado el repositorio a mi ordenador
-- He copiado los ficheros de Moodle y los he guardado en el repositorio local
+3 He copiado los ficheros de Moodle y los he guardado en el repositorio local
 - He modificado el archivo .gitignore ya creado para que ignore todos los archivos .png (*.png) y la carpeta historia (historia/)
 -He hecho un commit con estos cambios
 -He creado una nueva rama llamada modheroes y me he colocado en ella para después modificar el archivo heroes.md
