@@ -34,3 +34,75 @@ pisa los cambios del directorio de trabajo
 - git log - Mostrar historial de commits
 - git log --oneline - Mostrar historial de commits de forma más cómoda
 - git fetch - Bajar de GitHub sin hacer un merge automáticamente
+
+
+
+
+#COMANDOS
+- git init
+- git pull (link) master
+- nano .gitignore
+- git status
+- git add .gitignore
+- git add .
+- git commit -m “Primer commit de archivos y .gitignore”
+- git branch modheroes
+- git checkout modheroes
+- git log --oneline
+- nano heroes.md
+- git add .
+- git commit -m “Cambiando algunos héroes”
+- nano ciudades.md
+- git add .
+- git commit -m “Añadiendo el fichero ciudades”
+- git checkout master
+- nano heroes.md
+- git add .
+- git branch modmisiones
+- git checkout modmisiones
+- nano misiones.md
+- git add .
+- git commit -m “Actualizando las misiones”
+- git checkout modheroes
+- git merge modmisiones
+- nano heores.md
+- git add .
+- git commit -m “Uniendo las ramas modheroes y modmisiones”
+- git push (link) modheroes
+- git push (link) modmisiones
+- git push (link) master
+- git checkout master
+- git merge modmisiones
+- git commit -m “Uniendo las ramas modheroes y modmisiones”
+- git commit --amend -m “Uniendo las ramas master y modmisiones” (Arreglando confusión con el nombre)
+- git merge modheroes
+- git commit --amend -m “Uniendo las ramas master y modheroes” (Arreglando nombre)
+- git branch -d modheroes
+- git branch -d modmisiones
+- git push (ink) master
+- git reset --soft 0aa5545   (Código de referencia del commit “Cambiando algunos héroes”)
+
+
+#ExplicaciónEjercicio
+- Primero he creado el repositiorio privado en githum y he creado el README.md y el .gitignore
+- Después he descargado el repositorio a mi ordenador
+- He copiado los ficheros de Moodle y los he guardado en el repositorio local
+- He modificado el archivo .gitignore ya creado para que ignore todos los archivos .png (*.png) y la carpeta historia (historia/)
+-He hecho un commit con estos cambios
+-He creado una nueva rama llamada modheroes y me he colocado en ella para después modificar el archivo heroes.md
+- He hecho un nuevo commit con estos cambios
+- He creado un nuevo fichero con ciudades
+- He hecho un nuevo commit con estos cambios
+- He vuelto a la rama master para modificar en esta el fichero heroes.md
+- He hecho un nuevo commit con estos cambios
+- He creado una nueva rama llamada modmisiones y me he colocado en ella para modifical el fichero misiones.md
+- He hecho un nuevo commit con estos cambios
+- En este paso debía hacer un merge desde la rama modmisiones con la de modheroes pero lo hice al revés, este error lo soluciono más tarde
+- He solucionado los conflictos y he hecho un nuevo commit con estos cambios
+- He subido los cambios a GitHub
+- Ahora había que hacer un merge de la rama master con modmisiones, pero dado el error anterior he tenido que hacerlo en dos pasos, un commit para hacer merge con modmisiones y otro para hacerlo con modheroes y que de esta manera la rama master quedara totalmente actualizada respecto a las otras ramas
+- He borrado las ramas modheroes y modmisiones
+- He subido los cambios a GitHub
+- He creado un nuevo Issue en GitHub con la etiqueda “Help wanted”
+- He vuelto a un commit anterior utilizando el codigo de referencia de este
+- He cerrado el Issue en GitHub
