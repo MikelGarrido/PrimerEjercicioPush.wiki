@@ -38,7 +38,7 @@ pisa los cambios del directorio de trabajo
 
 
 
-#COMANDOS
+# COMANDOS
 - git init
 - git pull (link) master
 - nano .gitignore
@@ -83,7 +83,7 @@ pisa los cambios del directorio de trabajo
 - git reset --soft 0aa5545   (Código de referencia del commit “Cambiando algunos héroes”)
 
 
-#ExplicaciónEjercicio
+# ExplicaciónEjercicio
 - Primero he creado el repositiorio privado en githum y he creado el README.md y el .gitignore
 - Después he descargado el repositorio a mi ordenador
 - He copiado los ficheros de Moodle y los he guardado en el repositorio local
